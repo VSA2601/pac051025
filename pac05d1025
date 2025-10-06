@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>replit</title>
+        <style>
+            body{
+                background-color: teal;
+                background-image: url(ball.jpg);
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                background-position: top right;
+                background:radial-gradient(to right,20%yellow,40% red, 60% blue,80% green,100% white)
+                /* animation code */
+            @keyframes example 
+                0% {background-color: red;}
+                25% {background-color: yellow;}
+                50% {background-color: blue;}
+                100% {background-color: green;}
+            }
+            /* THe element to apply the animation to*/
+            div {
+                width:50px;
+                height:100px;
+                background-color: red;
+                animation-name: example;
+                animation-duration: 30s;
+            }
+        </style>
+    </head>
+    <body>
+        <div> 
+            Hello My Dear Friends </div></body>
+</html>
